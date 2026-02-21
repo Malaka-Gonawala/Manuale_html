@@ -1,0 +1,154 @@
+* {
+  border-radius: 7px;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 20px;
+  font-family: sans-serif;
+  color: #344a75;
+}
+
+.titolo {
+  font-size: 1.5rem;
+}
+
+body {
+  -ms-overflow-style: none;
+  --general_width: 97%;
+  width: var(--general_width);
+  margin: auto;
+  padding: 10px 10px;
+  overflow-x: hidden;
+  background-color: #5f9ea0;
+  text-align: center;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.container {
+  width: auto;
+  padding: 20px;
+  background-color: #faebd7;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.71rem;
+}
+
+.element {
+  text-align: left;
+  display: flexbox;
+  background-color: #bfc9de;
+  min-width: 440px;
+  flex: 1;
+  flex-basis: 420px;
+  height: auto;
+}
+
+.subElement {
+  margin: auto;
+  width: auto;
+  height: auto;
+  padding: 30px;
+}
+
+header,
+footer {
+  background-color: #faebd7;
+  width: 99%;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  padding: 7px;
+}
+
+#navBar {
+  width: 100%;
+}
+.navBtn {
+  width: 100%;
+  display: flex;
+  padding: 0px;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.navBtn li {
+  position: relative;
+  display: flexbox;
+  cursor: pointer;
+  list-style: none;
+  flex: 1;
+  min-width: 200px;
+  flex-basis: content;
+  background-color: #d9ccba;
+  padding: 15px;
+}
+a {
+  text-decoration: none;
+  color: #344a75;
+  font-size: 20px;
+  padding: 14px 16%;
+}
+
+#toTop :hover {
+  color: #5375b9;
+}
+
+ul :hover {
+  background-color: #b6aa9b;
+}
+
+.code {
+  background-color: #2d2a2e;
+  color: #fcfcfa;
+  padding: 20px;
+  margin: 0px;
+}
+.intElement {
+  color: #a6d775;
+}
+
+.otherElements {
+  color: #f84f51;
+}
+
+.bracs {
+  color: #8d9193;
+}
+
+.output {
+  background-color: #fff;
+  padding: 10px 40px 40px 10px;
+  color: black;
+  font-family: serif;
+  font-size: 1.1rem;
+}
+.output {
+  margin-top: 0px;
+}
+.ris {
+  margin: 0px;
+}
+.tab {
+  visibility: hidden;
+}
+#table {
+  border-collapse: collapse;
+}
+td {
+  border: 2px solid black;
+  padding: 8px;
+}
+
+.btn {
+  padding: 20px;
+  font-size: 1.1rem;
+}
+.btn:hover {
+  background-color: #adadad;
+}
+.btn:active {
+  background-color: #f0f0f0;
+}

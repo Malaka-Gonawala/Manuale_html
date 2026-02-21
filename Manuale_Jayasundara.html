@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manuale HTML CSS JS</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="shortcut icon" href="images/android-chrome-192x192.png" type="image/x-icon">
+  </head>
+
+  <body>
+    <header>
+      <h1 id="titolo">Manuale HTML CSS JS</h1>
+      <nav id="navBar">
+        <ul class="navBtn">
+          <li><a href="#paragrafo">Il Paragrafo</a></li>
+          <li><a href="#aCapo">Andare A Capo</a></li>
+          <li><a href="#titoli">I Titoli</a></li>
+          <li><a href="#grassetti">Grassetti E Corsivi</a></li>
+          <li><a href="#apici">Apici E Pendici</a></li>
+          <li><a href="#commenti">I Commenti</a></li>
+          <li><a href="#elenchi">I Elenchi</a></li>
+          <li><a href="#table">Le Tabelle</a></li>
+          <li><a href="#button">I Bottoni</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="container">
+      <!---------------------------------Il Paragrafo------------------------------------------------->
+      <div class="element" id="paragrafo">
+        <div class="subElement">
+          <h1>Il Paragrafo</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code>
+                <code class="bracs"
+                  >&lt;<code class="intElement">p</code>&gt;</code
+                >Esempio di codice<code class="bracs"
+                  >&lt;/<code class="intElement">p</code>&gt;</code
+                >
+              </code>
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <p class="ris">Esempio di codice</p>
+          </div>
+        </div>
+      </div>
+
+      <!---------------------------------Andare A Capo----------------------------------------------->
+      <div class="element" id="aCapo">
+        <div class="subElement">
+          <h1>Andare A Capo</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="otherElements">p</code>&gt;</code
+                >Esempio di
+                <code class="bracs"
+                  >&lt;<code class="intElement">br</code>&gt;</code
+                >codice<code class="bracs"
+                  >&lt;/<code class="otherElements">p</code>&gt;</code
+                ></code
+              >
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <p class="ris">Esempio di <br />codice</p>
+          </div>
+        </div>
+      </div>
+
+      <!---------------------------------I Titoli--------------------------------------------------->
+      <div class="element" id="titoli">
+        <div class="subElement">
+          <h1>I Titoli</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="intElement">h1</code>&gt;</code
+                >Esempio di codice<code class="bracs"
+                  >&lt;/<code class="intElement">h1</code>&gt;</code
+                ></code
+              >
+            </p>
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="intElement">h2</code>&gt;</code
+                >Esempio di codice<code class="bracs"
+                  >&lt;/<code class="intElement">h2</code>&gt;</code
+                ></code
+              >
+            </p>
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="intElement">h3</code>&gt;</code
+                >Esempio di codice<code class="bracs"
+                  >&lt;/<code class="intElement">h3</code>&gt;</code
+                ></code
+              >
+            </p>
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="intElement">h4</code>&gt;</code
+                >Esempio di codice<code class="bracs"
+                  >&lt;/<code class="intElement">h4</code>&gt;</code
+                ></code
+              >
+            </p>
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="intElement">h5</code>&gt;</code
+                >Esempio di codice<code class="bracs"
+                  >&lt;/<code class="intElement">h5</code>&gt;</code
+                ></code
+              >
+            </p>
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="intElement">h6</code>&gt;</code
+                >Esempio di codice<code class="bracs"
+                  >&lt;/<code class="intElement">h6</code>&gt;</code
+                ></code
+              >
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <h1 class="ris">Esempio di codice</h1>
+            <h2 class="ris">Esempio di codice</h2>
+            <h3 class="ris">Esempio di codice</h3>
+            <h4 class="ris">Esempio di codice</h4>
+            <h5 class="ris">Esempio di codice</h5>
+            <h6 class="ris">Esempio di codice</h6>
+          </div>
+        </div>
+      </div>
+
+      <!------------------------------------Grassetti E Corsivi-------------------------------------->
+      <div class="element" id="grassetti">
+        <div class="subElement">
+          <h1>Grassetti E Corsivi</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="otherElements">p</code>&gt;&lt;<code
+                    class="intElement"
+                    >strong</code
+                  >&gt;</code
+                >Esempio di codice (grassetto)<code class="bracs"
+                  >&lt;/<code class="intElement">strong</code>&gt;&lt;/<code
+                    class="otherElements"
+                    >p</code
+                  >&gt;</code
+                ></code
+              >
+            </p>
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="otherElements">p</code>&gt;&lt;<code
+                    class="intElement"
+                    >b</code
+                  >&gt;</code
+                >Esempio di codice (grassetto)<code class="bracs"
+                  >&lt;/<code class="intElement">b</code>&gt;&lt;/<code
+                    class="otherElements"
+                    >p</code
+                  >&gt;</code
+                ></code
+              >
+            </p>
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="otherElements">p</code>&gt;&lt;<code
+                    class="intElement"
+                    >em</code
+                  >&gt;</code
+                >Esempio di codice (corsivo)<code class="bracs"
+                  >&lt;/<code class="intElement">em</code>&gt;&lt;/<code
+                    class="otherElements"
+                    >p</code
+                  >&gt;</code
+                ></code
+              >
+            </p>
+            <p>
+              <code
+                ><code class="bracs"
+                  >&lt;<code class="otherElements">p</code>&gt;&lt;<code
+                    class="intElement"
+                    >i</code
+                  >&gt;</code
+                >Esempio di codice (corsivo)<code class="bracs"
+                  >&lt;/<code class="intElement">i</code>&gt;&lt;/<code
+                    class="otherElements"
+                    >p</code
+                  >&gt;</code
+                ></code
+              >
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <p class="ris"><strong>Esempio di codice (grassetto)</strong></p>
+            <p class="ris"><b>Esempio di codice (grassetto)</b></p>
+            <p class="ris"><em>Esempio di codice (corsivo)</em></p>
+            <p class="ris"><i>Esempio di codice (corsivo)</i></p>
+          </div>
+        </div>
+      </div>
+
+      <!---------------------------------Apici E Pendici------------------------------------------------->
+      <div class="element" id="apici">
+        <div class="subElement">
+          <h1>Apici E Pendici sup E sub</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code>
+                <code class="bracs"
+                  >&lt;<code class="otherElements">p</code>&gt;</code
+                >E = mc
+                <code class="bracs"
+                  >&lt;<code class="intElement">sup</code>&gt;</code>2<code class="bracs">&lt;/</code></code
+                ><code class="intElement">sup</code
+                ><code class="bracs">&gt;</code
+                ><code class="bracs"
+                  >&lt;/<code class="otherElements">p</code>&gt;</code
+                >
+              </code>
+            </p>
+            <p>
+              <code>
+                <code class="bracs"
+                  >&lt;<code class="otherElements">p</code>&gt;&lt;</code
+                ><code class="intElement">var</code><code class="bracs">&gt;&lt;<code class="intElement">sub</code>&gt;</code>2<code class="bracs">&lt;/</code></code
+                ><code class="intElement">sub</code
+                ><code class="bracs">&gt;&lt;/</code><code class="intElement">var</code><code class="bracs"
+                  >&gt;&lt;/<code class="otherElements">p</code>&gt;</code
+                >
+              </code>
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <p class="ris">E = mc<sup>2</sup></p>
+            <p class="ris"><var>x<sub>i</sub></var></p>
+          </div>
+        </div>
+      </div>
+
+      <!---------------------------------I Commenti------------------------------------------------->
+      <div class="element" id="commenti">
+        <div class="subElement">
+          <h1>I Commenti</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code>
+                <code class="bracs"
+                  >&lt;<code class="otherElements">p</code>&gt;</code
+                >Questo paragrafo si vede<code class="bracs"
+                  >&lt;/<code class="otherElements">p</code>&gt;</code
+                >
+              </code><br><br>
+              <code class="bracs">&lt;!-- <br><span class="tab">111</span>&lt;p&gt;Questo paragrafo non si vede&lt;/p&gt;<br> --&gt;</code>
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <p class="ris">Questo paragrafo si vede</p>
+          </div>
+        </div>
+      </div>
+
+      <!---------------------------------I Elenchi------------------------------------------------->
+      <div class="element" id="elenchi">
+        <div class="subElement">
+          <h1>I Elenchi ol E ul</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code>
+                <code class="bracs"
+                  >&lt;<code class="intElement">ul</code>&gt;</code
+                ><br>
+                <!--  -->
+
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">li</code>&gt;</code>primo elemento<code class="bracs">&lt;/<code class="intElement">li</code>&gt;</code><br>
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">li</code>&gt;</code>secondo elemento<code class="bracs">&lt;/<code class="intElement">li</code>&gt;</code><br>
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">li</code>&gt;</code>terzo elemento<code class="bracs">&lt;/<code class="intElement">li</code>&gt;</code>
+                
+                <!--  -->
+                <br>
+                <code class="bracs"
+                  >&lt;/<code class="intElement">ul</code>&gt;</code
+                >
+              </code>
+            </p>
+            <p>
+              <code>
+                <code class="bracs"
+                  >&lt;<code class="intElement">ol</code>&gt;</code
+                ><br>
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">li</code>&gt;</code>primo elemento<code class="bracs">&lt;/<code class="intElement">li</code>&gt;</code><br>
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">li</code>&gt;</code>secondo elemento<code class="bracs">&lt;/<code class="intElement">li</code>&gt;</code><br>
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">li</code>&gt;</code>terzo elemento<code class="bracs">&lt;/<code class="intElement">li</code>&gt;</code>
+                <br>
+                <code class="bracs"
+                  >&lt;/<code class="intElement">ol</code>&gt;</code
+                >
+              </code>
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <ul class="ris">
+                <li>primo elemento</li>
+                <li>secondo elemento</li>
+                <li>terzo elemento</li>
+            </ul>
+            <br>
+            <ol class="ris">
+                <li>primo elemento</li>
+                <li>secondo elemento</li>
+                <li>terzo elemento</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!---------------------------------Le Tabelle------------------------------------------------->
+      <div class="element" id="table">
+        <div class="subElement">
+          <h1>Le Tabelle</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code>
+                <code class="bracs"
+                  >&lt;<code class="intElement">table</code>&gt;</code
+                ><br>
+                <!--  -->
+
+
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">tr</code>&gt;&lt;<code class="intElement">td</code>&gt;</code>Colonna 1<code class="bracs">&lt;/<code class="intElement">td</code>&gt;&lt;<code class="intElement">td</code>&gt;</code>Colonna 2<code class="bracs">&lt;/<code class="intElement">td</code>&gt;&lt;/<code class="intElement">tr</code>&gt;</code><br>
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">tr</code>&gt;&lt;<code class="intElement">td</code>&gt;</code>Colonna 1,1<code class="bracs">&lt;/<code class="intElement">td</code>&gt;&lt;<code class="intElement">td</code>&gt;</code>Colonna 2,1<code class="bracs">&lt;/<code class="intElement">td</code>&gt;&lt;/<code class="intElement">tr</code>&gt;</code><br>
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">tr</code>&gt;&lt;<code class="intElement">td</code>&gt;</code>Colonna 1,2<code class="bracs">&lt;/<code class="intElement">td</code>&gt;&lt;<code class="intElement">td</code>&gt;</code>Colonna 2,2<code class="bracs">&lt;/<code class="intElement">td</code>&gt;&lt;/<code class="intElement">tr</code>&gt;</code><br>
+                <span class="tab">111</span><code class="bracs">&lt;<code class="intElement">tr</code>&gt;&lt;<code class="intElement">td</code>&gt;</code>Colonna 1,3<code class="bracs">&lt;/<code class="intElement">td</code>&gt;&lt;<code class="intElement">td</code>&gt;</code>Colonna 2,3<code class="bracs">&lt;/<code class="intElement">td</code>&gt;&lt;/<code class="intElement">tr</code>&gt;</code>
+
+                <!--  -->
+                <br>
+                <code class="bracs"
+                  >&lt;/<code class="intElement">table</code>&gt;</code
+                >
+              </code>
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <table id="table">
+                <tr ><td>Colonna 1</td><td>Colonna 2</td></tr>
+                <tr><td>Dato 1,1</td><td>Dato 1,2</td></tr>
+                <tr><td>Dato 2,1</td><td>Dato 2,2</td></tr>
+                <tr><td>Dato 3,1</td><td>Dato 3,2</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    
+
+    <!---------------------------------I Bottoni------------------------------------------------->
+    <div class="element" id="button">
+        <div class="subElement">
+          <h1>I Bottoni</h1>
+          <h2>Il codice</h2>
+          <div class="code">
+            <p>
+              <code>
+                <code class="bracs"
+                  >&lt;<code class="intElement">button</code>&gt;</code
+                >Cliccami<code class="bracs"
+                  >&lt;/<code class="intElement">button</code>&gt;</code
+                >
+              </code>
+            </p>
+          </div>
+          <h2>Interpretazione del codice</h2>
+          <div class="output">
+            <button class="btn">Esempio di codice</button>
+          </div>
+        </div>
+      </div>
+</div>
+    <footer>
+        <h3>© Tutti i diritti riservati a Jayasundara Malaka 4C Info.</h3>
+        <h5 id="toTop"><a href="#titolo" >Torna in Alto</a></h5>
+    </footer>
+  </body>
+</html>
